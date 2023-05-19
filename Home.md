@@ -12,14 +12,6 @@
 - [협업_컨벤션](#6._협업_컨벤션)
 - [프로젝트_참여자](#7.ㅡ프로젝트_참여자)
 
-
-# 3. 디자인
-- [UX](#8._UX)
-
-
-# 4. 회고
-- [회고](#9._회고)
-
 # Made by
-- 송민영 [minyoung10]
-- 류정현 [poly0112]
+- 송민영 [minyoung10](https://github.com/minyoung10)
+- 류정현 [poly0112](https://github.com/poly0112)
