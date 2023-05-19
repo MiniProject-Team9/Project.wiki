@@ -2,7 +2,7 @@
 [Home](https://github.com/MiniProject-Team9/Project/wiki/Home)
 
 # 1.기능
-- [서비스상세](#1._서비스상세)
+- [서비스상세](https://github.com/MiniProject-Team9/Project/wiki#1._%EC%84%9C%EB%B9%84%EC%8A%A4%EC%83%81%EC%84%B8)
 - [기능구현](#2._ 기능구현)
 - [MD_사용자_가이드](#3._MD_사용자_가이드)
 - [자주_묻는_질문](#4._자주_묻는_질문)
