@@ -8,10 +8,9 @@
 - [자주_묻는_질문](https://github.com/MiniProject-Team9/Project/wiki#4._%EC%9E%90%EC%A3%BC_%EB%AC%BB%EB%8A%94_%EC%A7%88%EB%AC%B8)
 
 # 2.협업
-- [개발일지](#5._개발일지)
-- [협업_컨벤션](#6._협업_컨벤션)
-- [프로젝트_참여자](#7.ㅡ프로젝트_참여자)
+- [개발일지](https://github.com/MiniProject-Team9/Project/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+- [프로젝트_참여자](https://github.com/MiniProject-Team9/Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 # Made by
-- 송민영 [minyoung10](https://github.com/minyoung10)
-- 류정현 [poly0112](https://github.com/poly0112)
+- 송민영 [minyoung10 Github Link](https://github.com/minyoung10)
+- 류정현 [poly0112 Github Link](https://github.com/poly0112)
