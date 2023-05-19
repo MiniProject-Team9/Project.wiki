@@ -1,4 +1,5 @@
 2023_01 OSS MiniProject
+[Home](https://github.com/MiniProject-Team9/Project/wiki/Home)
 
 # 1.기능
 - [서비스상세](#1._서비스상세)
