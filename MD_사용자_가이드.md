@@ -1,1 +1,8 @@
-[MD_사용자_가이드](https://github.com/MiniProject-Team9/Project/wiki#3._MD_%EC%82%AC%EC%9A%A9%EC%9E%90_%EA%B0%80%EC%9D%B4%EB%93%9C)
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
+# 음식 메뉴 추가하는 함수[void addFood(Food *s)]
