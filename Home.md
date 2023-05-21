@@ -1,4 +1,8 @@
-2023_01 OSS MiniProject
+### 2023_01 OSS MiniProject
+
+![image](https://github.com/MiniProject-Team9/Project/assets/130198459/c2b95523-e655-4a71-a260-dfdf8a954abf)
+
+### 키오스크를 쉽고 효율적으로 관리해보세요!
 
 # 목차
 # [HOME](https://github.com/MiniProject-Team9/Project/wiki)
